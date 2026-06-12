@@ -1,0 +1,73 @@
+@use '@/styles/variables.scss' as *;
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4rpx 16rpx;
+  border-radius: $radius-sm;
+  font-size: $font-size-xs;
+  font-weight: $font-weight-medium;
+  white-space: nowrap;
+  line-height: 1.5;
+}
+
+.active {
+  background: $color-status-active-bg;
+  color: $color-status-active;
+}
+
+.expiring {
+  background: $color-status-expiring-bg;
+  color: $color-status-expiring;
+}
+
+.expired {
+  background: $color-status-expired-bg;
+  color: $color-status-expired;
+}
+
+.key {
+  background: $color-status-key-bg;
+  color: $color-status-key;
+}
+
+.insured {
+  background: $color-success-bg;
+  color: $color-success;
+}
+
+.uninsured {
+  background: $color-error-bg;
+  color: $color-error;
+}
+
+.pending {
+  background: $color-warning-bg;
+  color: $color-warning;
+}
+
+.processing {
+  background: $color-primary-bg;
+  color: $color-primary;
+}
+
+.approved {
+  background: $color-primary-bg;
+  color: $color-primary;
+}
+
+.rejected {
+  background: $color-error-bg;
+  color: $color-error;
+}
+
+.completed {
+  background: $color-success-bg;
+  color: $color-success;
+}
+
+.default {
+  background: $color-bg-hover;
+  color: $color-text-secondary;
+}

@@ -1,0 +1,49 @@
+// ============================================
+// 主题配色变量 - 企业资产保险管理
+// ============================================
+
+// 品牌主题色：专业蓝色，代表信任与保障
+$color-primary: #165dff;
+$color-primary-light: #4080ff;
+$color-primary-dark: #0e42d2;
+$color-primary-bg: rgba(22, 93, 255, 0.08);
+
+// 辅助色：青色，用于强调重点数据
+$color-secondary: #36cfc9;
+$color-secondary-light: #5cdbd3;
+
+// 功能色
+$color-success: #00b42a;
+$color-success-bg: rgba(0, 180, 42, 0.08);
+$color-warning: #ff7d00;
+$color-warning-bg: rgba(255, 125, 0, 0.08);
+$color-error: #f53f3f;
+$color-error-bg: rgba(245, 63, 63, 0.08);
+$color-info: #165dff;
+
+// 业务状态色
+$color-status-active: #165dff;
+$color-status-active-bg: rgba(22, 93, 255, 0.1);
+$color-status-expiring: #ff7d00;
+$color-status-expiring-bg: rgba(255, 125, 0, 0.1);
+$color-status-expired: #f53f3f;
+$color-status-expired-bg: rgba(245, 63, 63, 0.1);
+$color-status-key: #722ed1;
+$color-status-key-bg: rgba(114, 46, 209, 0.1);
+
+// 背景色
+$color-bg-page: #f5f6f7;
+$color-bg-card: #ffffff;
+$color-bg-hover: #f2f3f5;
+$color-bg-gradient: linear-gradient(180deg, #eaf0ff 0%, #f5f6f7 100%);
+
+// 文本色
+$color-text-primary: #1d2129;
+$color-text-secondary: #4e5969;
+$color-text-tertiary: #86909c;
+$color-text-disabled: #c9cdd4;
+$color-text-white: #ffffff;
+
+// 边框色
+$color-border: #e5e6eb;
+$color-divider: #f2f3f5;
